@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "qualified_count": 4,
+    "tickers": [
+      "CPAY",
+      "AIZ",
+      "DLTR",
+      "ARES"
+    ],
+    "file": "2026-11-30.json"
+  },
+  {
     "date": "2026-11-27",
     "qualified_count": 6,
     "tickers": [
@@ -407,17 +418,5 @@
       "META"
     ],
     "file": "2026-10-19.json"
-  },
-  {
-    "date": "2026-10-16",
-    "qualified_count": 5,
-    "tickers": [
-      "ABBV",
-      "DLTR",
-      "TWLO",
-      "AMGN",
-      "META"
-    ],
-    "file": "2026-10-16.json"
   }
 ]
