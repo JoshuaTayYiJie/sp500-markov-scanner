@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-01",
+    "qualified_count": 5,
+    "tickers": [
+      "FTNT",
+      "CPAY",
+      "BBY",
+      "AIZ",
+      "ANET"
+    ],
+    "file": "2026-12-01.json"
+  },
+  {
     "date": "2026-11-30",
     "qualified_count": 4,
     "tickers": [
@@ -407,16 +419,5 @@
       "AMGN"
     ],
     "file": "2026-10-20.json"
-  },
-  {
-    "date": "2026-10-19",
-    "qualified_count": 4,
-    "tickers": [
-      "ABBV",
-      "DLTR",
-      "AMGN",
-      "META"
-    ],
-    "file": "2026-10-19.json"
   }
 ]
