@@ -1,6 +1,4 @@
 data_date,ticker,name,regime,signal,conviction,p_sideways,p_bull,p_bear,cur_ret_pct,bars_in_regime,n,signal25,n25,close,sma50,sma200,sma_spread_pct,close_vs_sma50_pct,close_vs_sma200_pct,atr14,reference_stop,reference_target,reward_risk,pass_count,pass_all,pass_1_bull,pass_2_return,pass_3_hold,pass_4_conviction,pass_5_positive,pass_6_sample,pass_7_crosscheck,pass_8_sma,failed_rules
-2026-12-01,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,14.22,2,213,0.1316,170,145.5,157.39,133.46,17.93,-7.56,9.02,7.19,131.12,173.11,1.92,8,True,True,True,True,True,True,True,True,True,
-2026-12-01,CPAY,Corpay,Bull,0.2535,0.2535,0.4648,0.3944,0.1408,9.27,7,199,0.1613,159,449.04,419.17,368.19,13.85,7.12,21.96,12.57,423.9,496.32,1.88,8,True,True,True,True,True,True,True,True,True,
-2026-12-01,BBY,Best Buy,Bull,0.2462,0.2462,0.3538,0.4462,0.2,7.46,2,523,0.2195,418,103.59,95.67,78.84,21.35,8.28,31.4,3.74,96.11,117.57,1.87,8,True,True,True,True,True,True,True,True,True,
-2026-12-01,AIZ,Assurant,Bull,0.2083,0.2083,0.7083,0.25,0.0417,7.2,29,286,0.125,228,319.43,292.76,263.18,11.24,9.11,21.37,5.98,307.46,341.12,1.81,8,True,True,True,True,True,True,True,True,True,
-2026-12-01,ANET,Arista Networks,Bull,0.1562,0.1562,0.4375,0.3594,0.2031,17.59,2,156,0.1639,124,195.71,189.63,169.69,11.75,3.21,15.33,13.08,169.56,241.07,1.73,8,True,True,True,True,True,True,True,True,True,
+2026-12-03,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,24.06,4,213,0.1316,170,164.58,156.58,134.21,16.67,5.11,22.63,8.25,148.09,196.26,1.92,8,True,True,True,True,True,True,True,True,True,
+2026-12-03,CPAY,Corpay,Bull,0.2535,0.2535,0.4648,0.3944,0.1408,10.2,9,199,0.1613,159,463.55,421.94,369.36,14.24,9.86,25.5,13.1,437.36,512.8,1.88,8,True,True,True,True,True,True,True,True,True,
+2026-12-03,ANET,Arista Networks,Bull,0.1562,0.1562,0.4375,0.3594,0.2031,11.96,4,156,0.1639,124,201.15,189.46,170.28,11.26,6.17,18.13,12.52,176.1,244.59,1.73,8,True,True,True,True,True,True,True,True,True,
