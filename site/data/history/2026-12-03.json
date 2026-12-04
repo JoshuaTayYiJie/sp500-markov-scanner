@@ -3,19 +3,19 @@
     "schema_version": 1,
     "completed_session": "2026-12-03",
     "latest_symbol_data_date": "2026-12-03",
-    "generated_at_utc": "2026-12-03T21:42:17.717890+00:00",
+    "generated_at_utc": "2026-12-04T11:11:33.031357+00:00",
     "constituent_source": "Wikipedia current constituents",
     "method": "Price-only Markov 20/25 + SMA50>SMA200",
     "ranking": "Conviction, then 25-day signal, then sample size"
   },
   "summary": {
     "universe": 503,
-    "analyzed": 499,
-    "unavailable": 4,
+    "analyzed": 498,
+    "unavailable": 5,
     "qualified": 3,
     "bull_regime": 65,
-    "sma_uptrend": 264,
-    "positive_signal": 461
+    "sma_uptrend": 263,
+    "positive_signal": 460
   },
   "rules": [
     {
@@ -64,7 +64,7 @@
       "key": "pass_1_bull",
       "label": "Bull regime",
       "count": 65,
-      "percent": 13.0
+      "percent": 13.1
     },
     {
       "key": "pass_2_return",
@@ -75,38 +75,38 @@
     {
       "key": "pass_3_hold",
       "label": "Regime held ≥ 2 bars",
-      "count": 310,
-      "percent": 62.1
+      "count": 309,
+      "percent": 62.0
     },
     {
       "key": "pass_4_conviction",
       "label": "Conviction ≥ 0.15",
-      "count": 72,
-      "percent": 14.4
+      "count": 71,
+      "percent": 14.3
     },
     {
       "key": "pass_5_positive",
       "label": "Positive signal",
-      "count": 461,
+      "count": 460,
       "percent": 92.4
     },
     {
       "key": "pass_6_sample",
       "label": "At least 90 transitions",
-      "count": 481,
+      "count": 480,
       "percent": 96.4
     },
     {
       "key": "pass_7_crosscheck",
       "label": "Positive 25-day signal",
-      "count": 427,
-      "percent": 85.6
+      "count": 426,
+      "percent": 85.5
     },
     {
       "key": "pass_8_sma",
       "label": "SMA50 > SMA200",
-      "count": 264,
-      "percent": 52.9
+      "count": 263,
+      "percent": 52.8
     }
   ],
   "qualified": [
@@ -376,8 +376,8 @@
       "close_vs_sma50_pct": 14.95,
       "close_vs_sma200_pct": 24.99,
       "atr14": 11.71,
-      "reference_stop": 542.25,
-      "reference_target": 605.41,
+      "reference_stop": 542.24,
+      "reference_target": 605.42,
       "reward_risk": 1.7,
       "pass_count": 7,
       "pass_all": false,
@@ -499,9 +499,9 @@
       "sma_spread_pct": 27.19,
       "close_vs_sma50_pct": 25.07,
       "close_vs_sma200_pct": 59.08,
-      "atr14": 25.6,
+      "atr14": 25.61,
       "reference_stop": 410.7,
-      "reference_target": 543.11,
+      "reference_target": 543.12,
       "reward_risk": 1.59,
       "pass_count": 7,
       "pass_all": false,
@@ -530,9 +530,9 @@
       "sma_spread_pct": 13.87,
       "close_vs_sma50_pct": 15.83,
       "close_vs_sma200_pct": 31.9,
-      "atr14": 8.38,
-      "reference_stop": 164.44,
-      "reference_target": 207.36,
+      "atr14": 8.39,
+      "reference_stop": 164.43,
+      "reference_target": 207.39,
       "reward_risk": 1.56,
       "pass_count": 7,
       "pass_all": false,
@@ -561,9 +561,9 @@
       "sma_spread_pct": 6.61,
       "close_vs_sma50_pct": -26.97,
       "close_vs_sma200_pct": -22.14,
-      "atr14": 5.09,
+      "atr14": 5.1,
       "reference_stop": 77.56,
-      "reference_target": 107.89,
+      "reference_target": 107.9,
       "reward_risk": 1.98,
       "pass_count": 6,
       "pass_all": false,
@@ -625,9 +625,9 @@
       "sma_spread_pct": -10.55,
       "close_vs_sma50_pct": 8.31,
       "close_vs_sma200_pct": -3.12,
-      "atr14": 4.43,
-      "reference_stop": 123.08,
-      "reference_target": 148.71,
+      "atr14": 4.44,
+      "reference_stop": 123.06,
+      "reference_target": 148.76,
       "reward_risk": 1.89,
       "pass_count": 6,
       "pass_all": false,
@@ -658,8 +658,8 @@
       "close_vs_sma50_pct": -8.92,
       "close_vs_sma200_pct": 22.01,
       "atr14": 9.26,
-      "reference_stop": 248.96,
-      "reference_target": 302.39,
+      "reference_stop": 248.95,
+      "reference_target": 302.4,
       "reward_risk": 1.88,
       "pass_count": 6,
       "pass_all": false,
@@ -690,8 +690,8 @@
       "close_vs_sma50_pct": 7.22,
       "close_vs_sma200_pct": 21.38,
       "atr14": 13.92,
-      "reference_stop": 639.0,
-      "reference_target": 719.23,
+      "reference_stop": 638.99,
+      "reference_target": 719.24,
       "reward_risk": 1.88,
       "pass_count": 6,
       "pass_all": false,
@@ -786,7 +786,7 @@
       "close_vs_sma50_pct": -3.87,
       "close_vs_sma200_pct": 2.48,
       "atr14": 5.23,
-      "reference_stop": 177.59,
+      "reference_stop": 177.58,
       "reference_target": 206.89,
       "reward_risk": 1.8,
       "pass_count": 6,
@@ -915,7 +915,7 @@
       "close_vs_sma200_pct": 6.46,
       "atr14": 35.83,
       "reference_stop": 608.61,
-      "reference_target": 807.63,
+      "reference_target": 807.62,
       "reward_risk": 1.78,
       "pass_count": 6,
       "pass_all": false,
@@ -947,7 +947,7 @@
       "close_vs_sma200_pct": 11.3,
       "atr14": 1.26,
       "reference_stop": 51.09,
-      "reference_target": 58.07,
+      "reference_target": 58.08,
       "reward_risk": 1.77,
       "pass_count": 6,
       "pass_all": false,
@@ -1021,38 +1021,6 @@
       ]
     },
     {
-      "data_date": "2026-12-02",
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "regime": "Sideways",
-      "signal": 0.1535,
-      "conviction": 0.1535,
-      "p_sideways": 0.5395,
-      "p_bull": 0.307,
-      "p_bear": 0.1535,
-      "cur_ret_pct": 0.45,
-      "bars_in_regime": 92,
-      "n": 475,
-      "signal25": 0.1314,
-      "n25": 379,
-      "close": 72.99,
-      "sma50": 72.64,
-      "sma200": 63.91,
-      "sma_spread_pct": 13.66,
-      "close_vs_sma50_pct": 0.48,
-      "close_vs_sma200_pct": 14.2,
-      "atr14": 0.14,
-      "reference_stop": 72.72,
-      "reference_target": 73.46,
-      "reward_risk": 1.73,
-      "pass_count": 6,
-      "pass_all": false,
-      "failed_rules": [
-        "Bull regime",
-        "20-day return ≥ +6%"
-      ]
-    },
-    {
       "data_date": "2026-12-03",
       "ticker": "ADI",
       "name": "Analog Devices",
@@ -1074,8 +1042,8 @@
       "close_vs_sma50_pct": -6.7,
       "close_vs_sma200_pct": -3.43,
       "atr14": 22.71,
-      "reference_stop": 320.48,
-      "reference_target": 444.39,
+      "reference_stop": 320.46,
+      "reference_target": 444.41,
       "reward_risk": 1.73,
       "pass_count": 6,
       "pass_all": false,
@@ -1147,12 +1115,45 @@
         "Bull regime",
         "20-day return ≥ +6%"
       ]
+    },
+    {
+      "data_date": "2026-12-03",
+      "ticker": "FFIV",
+      "name": "F5, Inc.",
+      "regime": "Bull",
+      "signal": 0.1449,
+      "conviction": 0.1449,
+      "p_sideways": 0.3623,
+      "p_bull": 0.3913,
+      "p_bear": 0.2464,
+      "cur_ret_pct": 17.28,
+      "bars_in_regime": 1,
+      "n": 344,
+      "signal25": 0.2019,
+      "n25": 275,
+      "close": 391.9,
+      "sma50": 388.29,
+      "sma200": 368.89,
+      "sma_spread_pct": 5.26,
+      "close_vs_sma50_pct": 0.93,
+      "close_vs_sma200_pct": 6.24,
+      "atr14": 17.71,
+      "reference_stop": 356.49,
+      "reference_target": 452.71,
+      "reward_risk": 1.72,
+      "pass_count": 6,
+      "pass_all": false,
+      "failed_rules": [
+        "Regime held ≥ 2 bars",
+        "Conviction ≥ 0.15"
+      ]
     }
   ],
   "unavailable_symbols": [
     "AES",
     "FDXF",
     "HONA",
+    "TECH",
     "VYLR"
   ],
   "disclaimer": "Research shortlist only. Verify the live daily chart in TradingView. Reference stop and target use the completed close and are not orders."
