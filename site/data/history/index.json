@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "qualified_count": 7,
+    "tickers": [
+      "FTNT",
+      "TRGP",
+      "DLTR",
+      "CSCO",
+      "CRWD",
+      "ANET",
+      "FERG"
+    ],
+    "file": "2026-12-07.json"
+  },
+  {
     "date": "2026-12-04",
     "qualified_count": 5,
     "tickers": [
@@ -409,17 +423,5 @@
       "AMGN"
     ],
     "file": "2026-10-23.json"
-  },
-  {
-    "date": "2026-10-22",
-    "qualified_count": 5,
-    "tickers": [
-      "ABBV",
-      "DLTR",
-      "PGR",
-      "ROP",
-      "AMGN"
-    ],
-    "file": "2026-10-22.json"
   }
 ]
