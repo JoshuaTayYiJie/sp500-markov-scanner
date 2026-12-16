@@ -1,9 +1,9 @@
 {
   "meta": {
     "schema_version": 1,
-    "completed_session": "2026-12-14",
-    "latest_symbol_data_date": "2026-12-14",
-    "generated_at_utc": "2026-12-15T16:09:29.683359+00:00",
+    "completed_session": "2026-12-15",
+    "latest_symbol_data_date": "2026-12-15",
+    "generated_at_utc": "2026-12-16T09:56:09.240442+00:00",
     "constituent_source": "Wikipedia current constituents",
     "method": "Price-only Markov 20/25 + SMA50>SMA200",
     "ranking": "Conviction, then 25-day signal, then sample size"
