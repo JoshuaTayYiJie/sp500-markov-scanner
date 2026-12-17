@@ -1,4 +1,3 @@
 data_date,ticker,name,regime,signal,conviction,p_sideways,p_bull,p_bear,cur_ret_pct,bars_in_regime,n,signal25,n25,close,sma50,sma200,sma_spread_pct,close_vs_sma50_pct,close_vs_sma200_pct,atr14,reference_stop,reference_target,reward_risk,pass_count,pass_all,pass_1_bull,pass_2_return,pass_3_hold,pass_4_conviction,pass_5_positive,pass_6_sample,pass_7_crosscheck,pass_8_sma,failed_rules
-2026-12-14,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,28.02,11,213,0.2105,170,168.37,156.12,137.57,13.49,7.84,22.39,10.01,148.36,206.81,1.92,8,True,True,True,True,True,True,True,True,True,
-2026-12-14,CMG,Chipotle Mexican Grill,Bull,0.25,0.25,0.4375,0.4062,0.1562,6.61,30,261,0.1868,209,37.69,34.08,33.78,0.88,10.59,11.57,1.41,34.87,42.97,1.88,8,True,True,True,True,True,True,True,True,True,
-2026-12-14,CSCO,Cisco,Bull,0.1948,0.1948,0.4675,0.3636,0.1688,21.86,8,462,0.2296,369,119.01,105.75,104.69,1.01,12.54,13.67,4.75,109.5,136.05,1.79,8,True,True,True,True,True,True,True,True,True,
+2026-12-16,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,33.55,13,213,0.2105,170,174.13,155.53,138.5,12.3,11.96,25.73,9.76,154.61,211.62,1.92,8,True,True,True,True,True,True,True,True,True,
+2026-12-16,CSCO,Cisco,Bull,0.1948,0.1948,0.4675,0.3636,0.1688,23.37,10,462,0.2296,369,120.15,105.9,105.09,0.77,13.45,14.33,4.75,110.65,137.17,1.79,8,True,True,True,True,True,True,True,True,True,
