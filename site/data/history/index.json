@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "qualified_count": 2,
+    "tickers": [
+      "FTNT",
+      "CSCO"
+    ],
+    "file": "2026-12-17.json"
+  },
+  {
     "date": "2026-12-16",
     "qualified_count": 2,
     "tickers": [
@@ -375,21 +384,5 @@
       "AMGN"
     ],
     "file": "2026-11-04.json"
-  },
-  {
-    "date": "2026-11-03",
-    "qualified_count": 9,
-    "tickers": [
-      "BBY",
-      "ABBV",
-      "DLTR",
-      "AIZ",
-      "PGR",
-      "ROP",
-      "ARES",
-      "ICE",
-      "AMGN"
-    ],
-    "file": "2026-11-03.json"
   }
 ]
