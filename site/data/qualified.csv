@@ -1,3 +1,4 @@
 data_date,ticker,name,regime,signal,conviction,p_sideways,p_bull,p_bear,cur_ret_pct,bars_in_regime,n,signal25,n25,close,sma50,sma200,sma_spread_pct,close_vs_sma50_pct,close_vs_sma200_pct,atr14,reference_stop,reference_target,reward_risk,pass_count,pass_all,pass_1_bull,pass_2_return,pass_3_hold,pass_4_conviction,pass_5_positive,pass_6_sample,pass_7_crosscheck,pass_8_sma,failed_rules
-2026-12-16,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,33.55,13,213,0.2105,170,174.13,155.53,138.5,12.3,11.96,25.73,9.76,154.61,211.62,1.92,8,True,True,True,True,True,True,True,True,True,
-2026-12-16,CSCO,Cisco,Bull,0.1948,0.1948,0.4675,0.3636,0.1688,23.37,10,462,0.2296,369,120.15,105.9,105.09,0.77,13.45,14.33,4.75,110.65,137.17,1.79,8,True,True,True,True,True,True,True,True,True,
+2026-12-17,FTNT,Fortinet,Bull,0.2805,0.2805,0.378,0.4512,0.1707,30.87,14,213,0.2105,170,179.48,155.33,138.98,11.77,15.54,29.14,9.55,160.38,216.17,1.92,8,True,True,True,True,True,True,True,True,True,
+2026-12-17,CSCO,Cisco,Bull,0.1948,0.1948,0.4675,0.3636,0.1688,25.35,11,462,0.2296,370,125.22,106.06,105.32,0.71,18.06,18.9,4.84,115.55,142.56,1.79,8,True,True,True,True,True,True,True,True,True,
+2026-12-17,ANET,Arista Networks,Bull,0.1562,0.1562,0.4375,0.3594,0.2031,12.46,2,156,0.1639,125,219.67,187.13,173.51,7.85,17.39,26.6,12.03,195.61,261.4,1.73,8,True,True,True,True,True,True,True,True,True,
