@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-29",
+    "qualified_count": 8,
+    "tickers": [
+      "FTNT",
+      "TRGP",
+      "CVNA",
+      "CSCO",
+      "DPZ",
+      "CRWD",
+      "AMD",
+      "ANET"
+    ],
+    "file": "2026-12-29.json"
+  },
+  {
     "date": "2026-12-28",
     "qualified_count": 6,
     "tickers": [
@@ -348,22 +363,5 @@
       "ANET"
     ],
     "file": "2026-11-13.json"
-  },
-  {
-    "date": "2026-11-12",
-    "qualified_count": 10,
-    "tickers": [
-      "CPAY",
-      "BBY",
-      "HCA",
-      "DLTR",
-      "AIZ",
-      "PGR",
-      "ROP",
-      "ARES",
-      "ICE",
-      "AMGN"
-    ],
-    "file": "2026-11-12.json"
   }
 ]
