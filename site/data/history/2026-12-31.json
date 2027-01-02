@@ -3,7 +3,7 @@
     "schema_version": 1,
     "completed_session": "2026-12-31",
     "latest_symbol_data_date": "2026-12-31",
-    "generated_at_utc": "2027-01-01T03:01:39.065417+00:00",
+    "generated_at_utc": "2027-01-02T02:49:32.580243+00:00",
     "constituent_source": "Wikipedia current constituents",
     "method": "Price-only Markov 20/25 + SMA50>SMA200",
     "ranking": "Conviction, then 25-day signal, then sample size"
